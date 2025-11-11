@@ -1,0 +1,13 @@
+{
+  "kartuKeluarga": [
+    {
+      "id": 1,
+      "headOfFamily": "John Doe",
+      "address": "Jl. Merdeka 123, Jakarta",
+      "members": [
+        { "name": "Jane Doe", "relation": "Wife", "age": 30 },
+        { "name": "Junior Doe", "relation": "Child", "age": 5 }
+      ]
+    }
+  ]
+}
